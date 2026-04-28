@@ -1,0 +1,93 @@
+{
+  "n_samples_after_filter": 320,
+  "split_sizes": {
+    "train": 192,
+    "val": 64,
+    "test": 64
+  },
+  "n_y_before_filter": 48,
+  "n_y_after_filter": 48,
+  "removed_y_count": 0,
+  "removed_y_label_names": [],
+  "kept_y_label_names": [
+    "Acti_Abramis_brama",
+    "Acti_Carassius_carassius",
+    "Acti_Cyprinus_carpio",
+    "Acti_Esox_lucius",
+    "Acti_Gasterosteus_aculeatus",
+    "Acti_Gobio_gobio",
+    "Acti_Leuciscus_leuciscus",
+    "Acti_Perca_fluviatilis",
+    "Acti_Rutilus_rutilus",
+    "Acti_Tinca_tinca",
+    "Amph_Bufo_bufo",
+    "Amph_Lissotriton_helveticus",
+    "Amph_Lissotriton_vulgaris",
+    "Amph_Rana_temporaria",
+    "Amph_Triturus_cristatus",
+    "Aves_Columba_livia",
+    "Aves_Columbidae_sp.",
+    "Aves_Erithacus_rubecula",
+    "Aves_Panurus_biarmicus",
+    "Aves_Parus_major",
+    "Aves_Passeriformes_sp2",
+    "Aves_Pica_pica",
+    "Aves_Prunella_modularis",
+    "Aves_Sturnus_vulgaris",
+    "Aves_Sylvia_atricapilla",
+    "Aves_Troglodytes_troglodytes",
+    "Aves_Turdus_sp.",
+    "Dmst_Bos_taurus",
+    "Dmst_Canis_familiaris",
+    "Dmst_Gallus_gallus",
+    "Dmst_Ovis_aries",
+    "Dmst_Phasianus_colchicus",
+    "Dmst_Rattus_norvegicus",
+    "Dmst_Sus_scrofa",
+    "Mamm_Apodemus_flavicollis",
+    "Mamm_Microtus_agrestis",
+    "Mamm_Muntiacus_reevesi",
+    "Mamm_Myodes_glareolus",
+    "Mamm_Oryctolagus_cuniculus",
+    "Mamm_Sciurus_carolinensis",
+    "Mamm_Sorex_araneus",
+    "Mamm_Vulpes_vulpes",
+    "Wafl_Aix_galericulata",
+    "Wafl_Anas_platyrhynchos",
+    "Wafl_Anatidae_sp.",
+    "Wafl_Ardea_cinerea",
+    "Wafl_Fulica_atra",
+    "Wafl_Gallinula_chloropus"
+  ],
+  "X_a_dim": 64,
+  "X_e_dim": 8,
+  "S_dim": 34,
+  "S_encoding_method": "rbf_fourier",
+  "S_rbf_num_centers": 16,
+  "S_fourier_num_frequencies": 8,
+  "SX_a_dim": 98,
+  "SX_e_dim": 42,
+  "X_aX_e_dim": 72,
+  "SX_aX_e_dim": 106,
+  "X_e_group_dims": {
+    "x_e_group_3to5": 3,
+    "x_e_group_1to5": 5
+  },
+  "SX_e_group_dims": {
+    "sx_e_group_3to5": 37,
+    "sx_e_group_1to5": 39
+  },
+  "X_aX_e_group_dims": {
+    "X_aX_e_g1": 67,
+    "X_aX_e_g2": 69
+  },
+  "SX_aX_e_group_dims": {
+    "SX_aX_e_g1": 101,
+    "SX_aX_e_g2": 103
+  },
+  "positive_ratio": {
+    "train": 0.1017795130610466,
+    "val": 0.0960286483168602,
+    "test": 0.1012369766831398
+  }
+}

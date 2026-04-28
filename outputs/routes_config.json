@@ -1,0 +1,82 @@
+{
+  "X_a_to_Y": {
+    "input_key": "X_a",
+    "mode": "classifier"
+  },
+  "X_a_to_X_eY": {
+    "input_key": "X_a",
+    "mode": "multitask"
+  },
+  "X_a_to_X_e_to_Y": {
+    "input_key": "X_a",
+    "mode": "two_stage"
+  },
+  "SX_a_to_Y": {
+    "input_key": "SX_a",
+    "mode": "classifier"
+  },
+  "SX_a_to_X_eY": {
+    "input_key": "SX_a",
+    "mode": "multitask"
+  },
+  "SX_a_to_X_e_to_Y": {
+    "input_key": "SX_a",
+    "mode": "two_stage"
+  },
+  "X_e_to_Y": {
+    "input_key": "X_e",
+    "mode": "classifier"
+  },
+  "X_e_g1_to_Y": {
+    "input_key": "X_e_g1",
+    "mode": "classifier"
+  },
+  "X_e_g2_to_Y": {
+    "input_key": "X_e_g2",
+    "mode": "classifier"
+  },
+  "SX_e_to_Y": {
+    "input_key": "SX_e",
+    "mode": "classifier"
+  },
+  "SX_e_g1_to_Y": {
+    "input_key": "SX_e_g1",
+    "mode": "classifier"
+  },
+  "SX_e_g2_to_Y": {
+    "input_key": "SX_e_g2",
+    "mode": "classifier"
+  },
+  "X_aX_e_to_Y": {
+    "input_key": "X_aX_e",
+    "mode": "classifier"
+  },
+  "X_aX_e_g1_to_Y": {
+    "input_key": "X_aX_e_g1",
+    "mode": "classifier"
+  },
+  "X_aX_e_g2_to_Y": {
+    "input_key": "X_aX_e_g2",
+    "mode": "classifier"
+  },
+  "SX_aX_e_to_Y": {
+    "input_key": "SX_aX_e",
+    "mode": "classifier"
+  },
+  "SX_aX_e_g1_to_Y": {
+    "input_key": "SX_aX_e_g1",
+    "mode": "classifier"
+  },
+  "SX_aX_e_g2_to_Y": {
+    "input_key": "SX_aX_e_g2",
+    "mode": "classifier"
+  },
+  "X_a_to_X_econdY": {
+    "input_key": "X_a",
+    "mode": "conditional_multitask"
+  },
+  "SX_a_to_X_econdY": {
+    "input_key": "SX_a",
+    "mode": "conditional_multitask"
+  }
+}
